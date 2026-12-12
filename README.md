@@ -1,4 +1,4 @@
-```markdown
+
 # network-checker
 
 A lightweight Bash script that checks your lab network, tests host and port reachability, and saves a timestamped report.
@@ -31,7 +31,7 @@ On Kali / Debian / Ubuntu:
 ```bash
 sudo apt update
 sudo apt install -y iproute2 iputils-ping netcat-traditional
-```
+
 
 ## How to Run
 
