@@ -105,7 +105,7 @@ Report saved to: network-report-2026-12-12_08-30-01.txt
 | Test | Command | Expected Result | Screenshot |
 |------|---------|-----------------|------------|
 | a – Normal run | `./network-check.sh` | `127.0.0.1` responds, ports 22 and 80 open | ![test-a-normal](network-checker/screenshots/20261212_184906.png) |
-| b – Host down | Same run (scroll to end) | No response from `192.168.0.2`, both ports closed, summary shows 1 of 2 | ![test-b-host-down](network-checker/screenshots/Screenshot From 2026-12-12 19-15-23.png) |
+| b – Host down | Same run (scroll to end) | No response from `192.168.0.2`, both ports closed, summary shows 1 of 2 | ![test-b-host-down](2026-12-1219-15-23.png) |
 | c – Missing file | `./network-check.sh nothing.txt` | Error message and exit code 1 | ![test-c-missing-file](network-checker/screenshots/20261212_190421.png) |
 
 ## Schedule (Cron)
